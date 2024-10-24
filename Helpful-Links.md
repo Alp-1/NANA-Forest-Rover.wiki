@@ -1,4 +1,3 @@
-[[_TOC_]]
 
 ## Project resources
 The GitLab [repository](https://git.soton.ac.uk/gdp-16/gdp_software) contains latest code for the project with related software issue/discussions
