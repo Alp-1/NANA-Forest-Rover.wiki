@@ -4,7 +4,8 @@ In ArduPilot, it is possible to specify the message rates for MAVLink messages i
 Alternatively, the message rate can be configured using MAVLink commands. See  [Using REQUEST_MESSAGE](https://ardupilot.org/dev/docs/mavlink-requesting-data.html#using-request-message) or [Using SET_MESSAGE_INTERVAL](https://ardupilot.org/dev/docs/mavlink-requesting-data.html#using-set-message-interval) for more information.  
 Note that conflicting requests might happen if multiple GCS or requests are made.
 
-![Alt text](image.png)
+![image](https://github.com/user-attachments/assets/6ddbead1-093f-44bf-b708-b7b680f6ca9b)
+
 
 More information can be found [here](https://ardupilot.org/dev/docs/mavlink-requesting-data.html).
 
