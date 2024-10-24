@@ -1,6 +1,5 @@
 This page contains some common issues and tips that may be useful when working with the rover.
 
-[[_TOC_]]
 
 # Jerking motion of the rover
 
