@@ -1,6 +1,6 @@
 
 ## Project resources
-The GitLab [repository](https://git.soton.ac.uk/gdp-16/gdp_software) contains latest code for the project with related software issue/discussions
+The Github [repository](https://github.com/Alp-1/NANA-A-Low-Cost-Approach-For-Autonomous-Forest-Navigation-Using-Mobile-Robotics-) contains latest code for the project with related software issue/discussions
 
 
 ## ArduPilot
