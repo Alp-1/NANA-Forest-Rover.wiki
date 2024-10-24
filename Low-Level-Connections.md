@@ -18,11 +18,12 @@ The existing code works with the following connection:
 The remaining wire connects between the Terminal A of motor driver to the current sensor.
 
 ## Low Level Controller connection
-![individual-low-level-boards.png](individual-low-level-boards.png)
+![image](https://github.com/user-attachments/assets/97a34771-bb03-4de7-b9c8-bd304ad2a0cc)
+
 
 There are two short IDC 10-pin connectors to connect between Pi Pico stripboards. Then the connectors going to top level is a 6-pin IDC connector between central hub and RC receiver, and a 10-pin IDC connector linking low-level to flight controller. The orientation of the plug is shown below and labelled with electrical tape.
 
-![Alt text](low-level-connector.png)
+![image](https://github.com/user-attachments/assets/6a1204a1-ea6f-437f-bc08-6d3553956ded)
 
 Note:
 
